@@ -31,6 +31,9 @@
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=white">
 <img src="https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white">
 <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=white">
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white">
+<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white">
+<img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white">
 <br/><br/>
 
 ### Backend<br/>
@@ -47,12 +50,24 @@
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white">
 <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white">
 <img src="https://img.shields.io/badge/Amazon%20AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white">
+<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white">
+<br/><br/>
+
+### AI<br/>
+<img src="https://img.shields.io/badge/Google%20Gemini%20API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white">
+<img src="https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=claude&logoColor=white">
+<img src="https://img.shields.io/badge/OpenAI%20Codex-412991?style=for-the-badge">
 <br/><br/>
 
 ### CI/CD<br/>
 <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white">
 <img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white">
 <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white">
+<br/><br/>
+
+### Test<br/>
+<img src="https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white">
+<img src="https://img.shields.io/badge/Testing%20Library-E33332?style=for-the-badge&logo=testinglibrary&logoColor=white">
 <br/><br/>
 
 </div>
@@ -62,6 +77,28 @@
 ## 🚀 Featured Project
 
 <table>
+<tr>
+<td width="100%">
+
+### [SellerDesk — 아마존·쿠팡 셀러 운영 대시보드](https://sellerdesk-six.vercel.app)
+
+아마존·쿠팡 셀러 운영팀을 위한 대시보드이자 주간 리포트 자동화 도구입니다.
+
+판매·광고·정산·재고·발주 CSV를 올리면 SKU별 마진, 광고 효율, 품절 위험과 발주 추천 수량을 계산하고,
+주간 리포트를 엑셀과 메신저용 글로 만들어 줍니다. 리포트에는 Gemini가 쓴 원인 해석 코멘트를 붙일 수 있습니다.
+로그인 없이 링크를 열면 가상 브랜드 샘플 데이터로 모든 화면을 바로 볼 수 있습니다.
+
+**개인 프로젝트 (AI 코딩 에이전트 Claude Code·Codex와 협업)**
+- 기획 문서(PRD·계산 규칙·아키텍처·결정 기록)를 먼저 확정하고, 기능을 작은 단위로 나눠 테스트부터 작성(TDD)한 뒤 CI·코드 리뷰·브라우저 확인으로 검증
+- "숫자는 코드가, AI는 설명만" 원칙: 계산은 순수 함수와 테스트로 보장하고, AI 응답에 입력에 없는 숫자가 있으면 버리고 다시 호출
+- AI가 비슷한 SKU를 바꿔 쓰는 문제를 할 일의 순서·SKU·수량은 코드가 붙이는 방식으로 해결, AI 모델은 실제 호출의 속도·정확도를 측정해 선택
+- 서버 DB 없이 브라우저(IndexedDB)에서만 데이터 처리, AI에는 집계 수치와 SKU 코드만 보내고 zod 입력 검증으로 지시문 주입 차단
+- UTF-8·EUC-KR 인코딩 판별과 행 단위 오류 안내 등 CSV 가져오기 예외 처리, GitHub Actions CI·버전 태그 자동화와 Vercel 배포
+
+**[🔗 서비스 바로가기](https://sellerdesk-six.vercel.app)** · **[📄 GitHub 저장소](https://github.com/kanghyunuk-dev/sellerdesk)**
+
+</td>
+</tr>
 <tr>
 <td width="100%">
 
