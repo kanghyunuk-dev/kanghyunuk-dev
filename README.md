@@ -87,12 +87,12 @@
 주간 리포트를 엑셀과 메신저용 글로 만들어 줍니다. 리포트에는 Gemini가 쓴 원인 해석 코멘트를 붙일 수 있습니다.
 로그인 없이 링크를 열면 가상 브랜드 샘플 데이터로 모든 화면을 바로 볼 수 있습니다.
 
-**개인 프로젝트 (AI 코딩 에이전트 Claude Code·Codex와 협업)**
-- 기획 문서(PRD·계산 규칙·아키텍처·결정 기록)를 먼저 확정하고, 기능을 작은 단위로 나눠 테스트부터 작성(TDD)한 뒤 CI·코드 리뷰·브라우저 확인으로 검증
-- "숫자는 코드가, AI는 설명만" 원칙: 계산은 순수 함수와 테스트로 보장하고, AI 응답에 입력에 없는 숫자가 있으면 버리고 다시 호출
-- AI가 비슷한 SKU를 바꿔 쓰는 문제를 할 일의 순서·SKU·수량은 코드가 붙이는 방식으로 해결, AI 모델은 실제 호출의 속도·정확도를 측정해 선택
-- 서버 DB 없이 브라우저(IndexedDB)에서만 데이터 처리, AI에는 집계 수치와 SKU 코드만 보내고 zod 입력 검증으로 지시문 주입 차단
-- UTF-8·EUC-KR 인코딩 판별과 행 단위 오류 안내 등 CSV 가져오기 예외 처리, GitHub Actions CI·버전 태그 자동화와 Vercel 배포
+**개인 프로젝트 (Claude Code·Codex 활용)**
+- 기획 문서(PRD·계산 규칙·ADR) 우선 확정, 테스트 우선(TDD) 개발과 CI 검증
+- Gemini AI 코멘트: 입력에 없는 숫자 검사·재호출, SKU·수량은 코드가 지정
+- 서버 DB 없이 브라우저(IndexedDB)에서 데이터 처리, zod 입력 검증
+- CSV 인코딩(UTF-8·EUC-KR) 판별과 행 단위 오류 안내
+- GitHub Actions CI·버전 태그 자동화, Vercel 배포
 
 **[🔗 서비스 바로가기](https://sellerdesk-six.vercel.app)** · **[📄 GitHub 저장소](https://github.com/kanghyunuk-dev/sellerdesk)**
 
